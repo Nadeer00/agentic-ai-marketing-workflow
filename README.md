@@ -2,8 +2,6 @@
 
 **Version:** 1.1  
 **Built with:** n8n · Groq (Llama 3.3-70b) · Serper.dev · Hunter.io · Google Workspace (Sheets + Gmail)  
-**Created by:** Niwantha Sithumal · 2026-01-27
-
 ---
 
 ## Project Overview
@@ -47,10 +45,6 @@ HUNTER_API_KEY=your_hunter_api_key_here
 GROQ_API_KEY=your_groq_api_key_here
 GOOGLE_SHEET_ID=your_google_sheet_id_here
 ```
-
-> **Finding your Google Sheet ID:**  
-> Open your Google Sheet. The ID is in the URL:  
-> `https://docs.google.com/spreadsheets/d/`**`THIS_IS_YOUR_SHEET_ID`**`/edit`
 
 ### 2. Start the Application
 
